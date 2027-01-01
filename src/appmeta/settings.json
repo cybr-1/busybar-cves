@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "watch": {
+      "label": "Only alert for (optional)",
+      "description": "Vendors or products, separated by commas, e.g. Microsoft, Fortinet, vCenter. Empty alerts for everything.",
+      "type": "string",
+      "default": "",
+      "max_length": 200
+    },
+    "check_minutes": {
+      "label": "Check every (minutes)",
+      "type": "integer",
+      "default": 30,
+      "min": 10,
+      "max": 240,
+      "step": 10
+    },
+    "effects": {
+      "label": "Alert animation",
+      "type": "boolean",
+      "default": true
+    },
+    "alert_sound": {
+      "label": "Sound on alert",
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

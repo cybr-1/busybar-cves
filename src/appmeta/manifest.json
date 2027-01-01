@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "app.cybr-1.exploited",
+  "name": "Exploited CVEs",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "Vulnerabilities newly confirmed as exploited. Data: CISA KEV",
+  "author": "cybr-1"
+}
